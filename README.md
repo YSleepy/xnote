@@ -39,3 +39,19 @@ cd <本仓库>; git add -A; git commit -m "更新官方内容"; git push
 - 整图：**永远新建一张图**（`<图名> (2).kgraph`），不会覆盖用户改过的库。
 - 内容包：只写正文，且**只挂到还没有内容的节点**；用户自己写的正文优先。
 - 装过的版本记在本地 `official\state.json`，同一个包再点安装会直接返回"已是最新"。
+## 镜像与分发
+
+gitee 对程序请求整站返回 403（WAF），客户端取不到这里的文件，所以本仓同步一份到 GitHub，由 jsDelivr 分发：
+
+- 主仓：`https://gitee.com/XSleepy/xnote`（你改这里）
+- 镜像：`https://github.com/YSleepy/xnote`（分支 `main`）
+- 客户端默认读：`https://cdn.jsdelivr.net/gh/YSleepy/xnote@main`
+
+改完数据后推两处：
+
+```powershell
+git push origin master          # gitee
+git push github master:main     # GitHub 镜像（remote 已配好）
+```
+
+jsDelivr 对 `@main` 有缓存，推送后一般几十秒生效；急用可以带版本号 `@<commit>` 访问。
