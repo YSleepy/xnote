@@ -1,18 +1,18 @@
 {
   "format": "cgcatalog",
   "formatVersion": 1,
-  "generatedAt": "2026-12-07T07:21:34.219Z",
+  "generatedAt": "2026-12-07T08:15:27.217Z",
   "items": [
     {
       "kind": "graph",
       "id": "math-hs-sample",
       "title": "官方知识库",
-      "desc": "13 个知识点、15 条依赖，函数与导数、数列、立体几何都有；导入后是一张完整的新图，可在此基础上继续加",
-      "version": "2026.12.07",
+      "desc": "14 个知识点、15 条依赖，函数与导数、数列、立体几何都有，并新增「坐标系与变换」（内容为可交互的 3D→2D 演示）；导入后是一张完整的新图，可在此基础上继续加",
+      "version": "2026.12.07.2",
       "file": "graphs/官方知识库.kgbundle",
-      "bytes": 71277,
-      "sha256": "5b70c5fc0d40bf88745b2ba8a32dc9e02e71ae67594037d3953357bb510a97be",
-      "nodeCount": 13,
+      "bytes": 109435,
+      "sha256": "795b7010d39ee293417e894ea06a3f0815848e2d8ac929a23b42fe73f067071c",
+      "nodeCount": 14,
       "edgeCount": 15
     }
   ]
