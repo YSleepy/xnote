@@ -1,17 +1,17 @@
 {
   "format": "cgcatalog",
   "formatVersion": 1,
-  "generatedAt": "2026-12-07T07:04:12.960Z",
+  "generatedAt": "2026-12-07T07:21:34.219Z",
   "items": [
     {
       "kind": "graph",
       "id": "math-hs-sample",
-      "title": "高中数学示例图",
-      "desc": "13 个知识点、15 条依赖，函数与导数、数列、立体几何都有，用来试关系图与预览",
+      "title": "官方知识库",
+      "desc": "13 个知识点、15 条依赖，函数与导数、数列、立体几何都有；导入后是一张完整的新图，可在此基础上继续加",
       "version": "2026.12.07",
-      "file": "graphs/高中数学示例.kgbundle",
-      "bytes": 71238,
-      "sha256": "bb2d644ecb52399c8b66975df0d94fd19eed146457fb148a08e647c23e937fc9",
+      "file": "graphs/官方知识库.kgbundle",
+      "bytes": 71277,
+      "sha256": "5b70c5fc0d40bf88745b2ba8a32dc9e02e71ae67594037d3953357bb510a97be",
       "nodeCount": 13,
       "edgeCount": 15
     }
