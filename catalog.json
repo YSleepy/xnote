@@ -1,7 +1,7 @@
 {
   "format": "cgcatalog",
   "formatVersion": 1,
-  "generatedAt": "2026-12-10T07:31:43.391Z",
+  "generatedAt": "2026-12-10T07:33:58.649Z",
   "items": [
     {
       "kind": "graph",
@@ -9,7 +9,7 @@
       "title": "官方知识库",
       "desc": "13 个知识点、14 条依赖，函数与导数、数列、立体几何都有，并含「坐标系与变换」：一条可逐步播放的 3D 管线演示（局部→世界→观察→裁剪→NDC→屏幕），相机按游戏引擎的位姿方式摆位，投影矩阵把视锥捏成立方体",
       "version": "2026.12.10.2",
-      "file": "graphs/官方知识库.kgbundle",
+      "file": "https://cdn.jsdelivr.net/gh/YSleepy/xnote@9aadbaf/graphs/官方知识库.kgbundle",
       "bytes": 132165,
       "sha256": "e1a49c13e2c4ac4e2af8ff5dfad71b37af5f238e968f3581f031e812360273b1",
       "nodeCount": 13,
